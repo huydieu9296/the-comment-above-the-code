@@ -1,0 +1,1 @@
+{"description":"One-line code comment entry for the make.fun bounty 'The Comment Above the Code'.","license":"MIT","name":"the-comment-above-the-code","scripts":{"start":"node main.ts","test":"node main.ts"},"type":"module","version":"1.0.0"}
