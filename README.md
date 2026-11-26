@@ -1,8 +1,8 @@
 # The Comment Above the Code
 
 [![make.fun bounty](https://make.fun/badge/u-mfnakmal-the-comment-above-the-code-35e38026.svg)](https://make.fun/bounty/u-mfnakmal-the-comment-above-the-code-35e38026)
-[![rank](https://make.fun/badge/huydieu9296/the-comment-above-the-code/rank.svg)](https://make.fun/bounty/u-mfnakmal-the-comment-above-the-code-35e38026)
-[![reward](https://make.fun/badge/huydieu9296/the-comment-above-the-code/reward.svg)](https://make.fun/bounty/u-mfnakmal-the-comment-above-the-code-35e38026)
+[![rank](https://make.fun/badge/u-mfnakmal-the-comment-above-the-code-35e38026/huydieu9296/the-comment-above-the-code/rank.svg)](https://make.fun/bounty/u-mfnakmal-the-comment-above-the-code-35e38026)
+[![reward](https://make.fun/badge/u-mfnakmal-the-comment-above-the-code-35e38026/huydieu9296/the-comment-above-the-code/reward.svg)](https://make.fun/bounty/u-mfnakmal-the-comment-above-the-code-35e38026)
 
 A one-line code comment for the [make.fun bounty "The Comment Above the Code"](https://make.fun/bounty/u-mfnakmal-the-comment-above-the-code-35e38026) — the warning every codebase has, and every developer has learned to obey the hard way.
 
